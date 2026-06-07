@@ -1,0 +1,47 @@
+[
+  {
+    "ma_ct": "CR7",
+    "ten_ct": "Cristiano Ronaldo",
+    "so_tran": 50,
+    "ban_thang": 35,
+    "kien_tao": 10,
+    "diem_thanh_tich": 80,
+    "danh_hieu": "Vàng"
+  },
+  {
+    "ma_ct": "MESSI",
+    "ten_ct": "Lionel Messi",
+    "so_tran": 48,
+    "ban_thang": 32,
+    "kien_tao": 15,
+    "diem_thanh_tich": 79,
+    "danh_hieu": "Vàng"
+  },
+  {
+    "ma_ct": "NEYMAR",
+    "ten_ct": "Neymar Jr",
+    "so_tran": 42,
+    "ban_thang": 20,
+    "kien_tao": 12,
+    "diem_thanh_tich": 52,
+    "danh_hieu": "Bạc"
+  },
+  {
+    "ma_ct": "MBAPPE",
+    "ten_ct": "Kylian Mbappe",
+    "so_tran": 38,
+    "ban_thang": 25,
+    "kien_tao": 8,
+    "diem_thanh_tich": 58,
+    "danh_hieu": "Bạc"
+  },
+  {
+    "ma_ct": "HAALAND",
+    "ten_ct": "Erling Haaland",
+    "so_tran": 35,
+    "ban_thang": 28,
+    "kien_tao": 6,
+    "diem_thanh_tich": 62,
+    "danh_hieu": "Bạc"
+  }
+]
